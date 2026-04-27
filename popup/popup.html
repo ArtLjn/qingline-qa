@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>QingLan Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>QingLan Assistant</h1>
+
+    <div class="form-group">
+      <label>API Key</label>
+      <input type="password" id="apiKey" placeholder="sk-..." />
+    </div>
+
+    <div class="form-group">
+      <label>模型</label>
+      <input type="text" id="model" placeholder="qwen-plus" />
+    </div>
+
+    <div class="form-group">
+      <label>Base URL</label>
+      <input type="text" id="baseUrl" placeholder="https://dashscope.aliyuncs.com/compatible-mode/v1" />
+    </div>
+
+    <div class="form-group">
+      <label>每题延迟 <span id="delayValue">1.0</span>s</label>
+      <input type="range" id="delay" min="500" max="3000" step="100" value="1000" />
+    </div>
+
+    <button id="save">保存设置</button>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

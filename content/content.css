@@ -1,0 +1,115 @@
+/* 浮动控制面板样式 */
+
+#qa-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 280px;
+  background: #1a1a2e;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  color: #e0e0e0;
+  overflow: hidden;
+  user-select: none;
+}
+
+#qa-float-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #16213e;
+  cursor: move;
+}
+
+#qa-float-title {
+  font-weight: 600;
+  font-size: 12px;
+  color: #a8d8ea;
+  letter-spacing: 0.5px;
+}
+
+#qa-float-toggle {
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+#qa-float-toggle:hover {
+  color: #fff;
+}
+
+#qa-float-body {
+  padding: 12px;
+}
+
+#qa-float-status {
+  text-align: center;
+  padding: 6px 0;
+  color: #a0a0a0;
+  font-size: 12px;
+}
+
+#qa-float-start {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #0f3460, #533483);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 8px;
+}
+
+#qa-float-start:hover {
+  background: linear-gradient(135deg, #16213e, #6a4c93);
+  transform: translateY(-1px);
+}
+
+#qa-float-start.running {
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+}
+
+#qa-float-start.running:hover {
+  background: linear-gradient(135deg, #a93226, #c0392b);
+}
+
+#qa-float-log {
+  max-height: 160px;
+  overflow-y: auto;
+  font-size: 11px;
+  color: #888;
+  border-top: 1px solid #2a2a4a;
+  padding-top: 8px;
+  margin-top: 4px;
+}
+
+#qa-float-log div {
+  padding: 2px 0;
+  line-height: 1.4;
+  word-break: break-all;
+}
+
+/* 滚动条美化 */
+#qa-float-log::-webkit-scrollbar {
+  width: 4px;
+}
+
+#qa-float-log::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#qa-float-log::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 2px;
+}
